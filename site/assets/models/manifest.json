@@ -1,0 +1,62 @@
+{
+  "base": {
+    "bytes": 1336756,
+    "tri": 63758,
+    "draw": 23
+  },
+  "bath": {
+    "bytes": 357456,
+    "tri": 16354,
+    "draw": 7
+  },
+  "clay": {
+    "bytes": 946088,
+    "tri": 55992,
+    "draw": 6
+  },
+  "garage": {
+    "bytes": 117032,
+    "tri": 5672,
+    "draw": 6
+  },
+  "hall": {
+    "bytes": 110900,
+    "tri": 4994,
+    "draw": 8
+  },
+  "living": {
+    "bytes": 1309580,
+    "tri": 72640,
+    "draw": 8
+  },
+  "plants": {
+    "bytes": 1745696,
+    "tri": 352296,
+    "draw": 16
+  },
+  "roof": {
+    "bytes": 136704,
+    "tri": 5103,
+    "draw": 2
+  },
+  "sage": {
+    "bytes": 969548,
+    "tri": 56950,
+    "draw": 8
+  },
+  "sand": {
+    "bytes": 975656,
+    "tri": 56398,
+    "draw": 7
+  },
+  "shower": {
+    "bytes": 406016,
+    "tri": 20342,
+    "draw": 8
+  },
+  "yard": {
+    "bytes": 560044,
+    "tri": 24164,
+    "draw": 6
+  }
+}

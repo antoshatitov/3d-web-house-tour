@@ -1,0 +1,9 @@
+* text=auto eol=lf
+site/** -text
+*.cmd text eol=crlf
+*.blend binary
+*.webp binary
+*.glb binary
+*.zip binary
+*.wasm binary
+*.ktx2 binary

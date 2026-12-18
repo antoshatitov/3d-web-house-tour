@@ -1,0 +1,14 @@
+/work/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.blend[0-9]*
+*.log
+.env
+.env.*
+.venv/
+*.tmp
+node_modules/
+.vscode/
+.idea/

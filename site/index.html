@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#262620">
+<title>3D-прогулка</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script></head>
+<body>
+<canvas id="view" aria-label="Интерактивная модель дома" tabindex="0"></canvas>
+<div id="shade"></div>
+<header>
+ <div id="area"><img src="icon.svg" alt=""><span>137,4 м²</span></div>
+ <nav id="switch" class="glass" aria-label="Вид"><button id="walk" aria-pressed="true" data-icon="walk">Прогулка</button><button id="pano" aria-pressed="false" data-icon="pano">Панорама</button></nav>
+ <div id="actions"><button id="light" class="glass" data-icon="sun" aria-expanded="false" aria-label="Освещение"><span>Золотой час</span><i data-icon="down"></i></button><button id="help" class="glass round" data-icon="help" aria-label="Управление" title="Управление"></button><button class="glass round" id="full" data-icon="expand" aria-label="На весь экран" title="На весь экран"></button></div>
+</header>
+<section id="lightmenu" hidden class="glass" aria-label="Время суток"></section>
+<div id="controls">
+ <div class="overline"><span id="counter">01</span><div class="rail"><div></div></div>12</div>
+ <h1 id="title">Кухня-гостиная</h1>
+ <div class="line"><button class="round glass" id="prev" data-icon="left" aria-label="Предыдущий ракурс"></button><div id="strip"></div><button class="round glass" id="next" data-icon="right" aria-label="Следующий ракурс"></button><button id="grid" class="round glass" data-icon="grid" aria-label="Все ракурсы" title="Все ракурсы"></button></div>
+</div>
+<div id="stick" class="glass" aria-label="Джойстик движения"><b></b></div>
+<button id="map" class="glass" aria-label="Открыть план дома"><div id="mini"></div><span>План дома<i data-icon="open"></i></span></button>
+<div id="hint"></div>
+<div id="status" hidden role="status"></div>
+<div id="start"><img src="icon.svg" width="72" alt=""><small>Загружаем 3D-тур…</small><span></span></div>
+<dialog id="modal"><div id="head"><h2></h2><button class="round" data-icon="close" aria-label="Закрыть"></button></div><div id="panel"></div></dialog>
+<script>window.addEventListener('error',e=>{if(e.message && !document.body.classList.contains('ready'))document.querySelector('#start small').textContent=e.message});if(location.protocol==='file:')document.querySelector('#start small').textContent='Откройте тур через HTTP. Инструкция есть в README.'</script>
+<script type="module" src="app.js"></script>
+</body></html>
